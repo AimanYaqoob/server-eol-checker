@@ -507,7 +507,7 @@ def main():
                 }
                 return colors_map.get(val, "")
 
-            styled = filtered_df.style.applymap(highlight_risk, subset=["Risk Level"])
+            styled = filtered_df.style.map(highlight_risk, subset=["Risk Level"])
             st.dataframe(styled, use_container_width=True, height=400)
 
             st.markdown("---")
